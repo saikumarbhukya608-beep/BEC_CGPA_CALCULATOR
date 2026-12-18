@@ -1,0 +1,137 @@
+
+	
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Bapatla Engineering College CGPA Calculator">
+
+    <title>BEC CGPA Calculator</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">∑ BEC CGPA Calculator</div>
+
+        <ul>
+            <li><a href="#calculator">Calculator</a></li>
+            <li><a href="#results">Results</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <h1>CGPA Calculator</h1>
+            <p>Bapatla Engineering College</p>
+        </section>
+
+        <!-- Controls -->
+        <div class="controls">
+            <div class="segment">
+                <button class="active"
+                        id="singleMode"
+                        type="button">
+                    Semester
+                </button>
+            </div>
+        </div>
+
+        <!-- Calculator Workspace -->
+        <div class="workspace" id="calculator">
+
+            <!-- Subject Details -->
+            <section class="card">
+
+                <div class="card-head">
+                    <h2>Subject Details</h2>
+
+                    <button class="add"
+                            id="addSemester"
+                            type="button">
+                        + Add Semester
+                    </button>
+                </div>
+
+                <!-- Semester List -->
+                <div id="semesterList"></div>
+
+                <!-- Action Buttons -->
+                <div class="actions">
+
+                    <button class="calculate"
+                            id="calculate"
+                            type="button">
+                        Calculate CGPA
+                    </button>
+
+                    <button class="reset"
+                            id="reset"
+                            type="button">
+                        Reset
+                    </button>
+
+                </div>
+
+            </section>
+
+            <!-- Results Section -->
+            <aside class="card results" id="results">
+
+                <h2>Academic Results</h2>
+
+                <div class="result-content" id="result">
+
+                    <div class="target">🎓</div>
+
+                    <p>
+                        Enter your subject details
+                        to calculate your SGPA and CGPA.
+                    </p>
+
+                </div>
+
+            </aside>
+
+        </div>
+
+        <!-- Grade Guide -->
+        <section class="card guide">
+
+            <h2>Grade Point Guide</h2>
+
+            <div class="grade-grid">
+
+                <div>90–100 <b>10 (S)</b></div>
+                <div>80–89 <b>9 (A)</b></div>
+                <div>70–79 <b>8 (B)</b></div>
+                <div>60–69 <b>7 (C)</b></div>
+                <div>50–59 <b>6 (D)</b></div>
+                <div>40–49 <b>5 (E)</b></div>
+                <div>Below 40 <b>0 (F)</b></div>
+
+            </div>
+
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <strong>Developed by Sai Kumar</strong>
+        </footer>
+
+    </main>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
+
+
